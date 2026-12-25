@@ -77,8 +77,6 @@ class StreetsGirl(Candidate):
         print(f"Hung out with {self.first_name}, but she was texting 3 other guys. Mental -50!")
 
 
-
-
 while True:
     print("---------------------------------------------------")
     print(" Goodday! This is the Compatible Partner Game!!!")
