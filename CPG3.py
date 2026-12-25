@@ -18,7 +18,6 @@ class Candidate:
 
     def __str__(self):
         return(
-
             f"Name: {self.name}\n"
             f"Age: {self.age}\n"
             f"Vibe: {self.vibe}\n"
