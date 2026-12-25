@@ -40,7 +40,6 @@ class Candidate:
         print("Locked in on coding and hoops. Mental health recovered!")
     
 
-
 class ChillGirl(Candidate):
     def __init__(self, name, age, vibe, pros, cons, ghost_chance=30):
         super().__init__(name, age, vibe, pros, cons, affection=50)
